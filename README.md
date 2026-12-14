@@ -14,6 +14,15 @@ synthetic data, with a Persian RTL web UI.*
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![AtillAI](https://img.shields.io/badge/by-AtillAI-orange)](https://atillai.ir)
 
+![Measured two-moons training run: learned decision surface with validation points, loss curves, and run readouts including the gradient check](docs/assets/results.svg)
+
+![Architecture: the 2-16-2 MLP drawn in full, 82 parameters, ReLU hidden layer and softmax output](docs/assets/architecture.svg)
+
+*Figures are generated from a real seeded run on the synthetic two-moons
+demo (seed 42, validation accuracy 1.000) by
+[`scripts/make_figures.py`](scripts/make_figures.py) — regenerate with
+`pip install -e ".[figures]" && python scripts/make_figures.py`.*
+
 ---
 
 ## فارسی
